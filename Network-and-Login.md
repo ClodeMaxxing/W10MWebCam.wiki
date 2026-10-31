@@ -22,7 +22,7 @@ On the phone under **Network**, and on the settings page under **Network**:
 
 | Switch | Default | What it does |
 |---|---|---|
-| **Video over Wi-Fi** | On | The video for any viewer that is not on the USB cable. **The video has no login** (OBS and VLC can't send one), so while it is on anyone on your network can watch; the app warns about this *unauthenticated network video*. Off: only the PC on the cable gets video, and Wi-Fi viewers are disconnected. |
+| **Video over Wi-Fi** | Off (asked once at the first start, since 1.2) | The video for any viewer that is not on the USB cable. **The video has no login** (OBS and VLC can't send one), so while it is on anyone on your network can watch; the app warns about this *unauthenticated network video*. Off: only the PC on the cable gets video, and Wi-Fi viewers are disconnected. |
 | **Web page** | On | The settings page and `/status` (and with them the log and stats pages). Off: only the video is served. Only the phone can switch it back on. |
 | **Log page** | Off | The app's log at `/log`, for `tools\Get-Phone-Log.cmd`. |
 | **Stats page** | Off | Graphs of the last 12 hours, sampled while it is on. See [[Stats Page]]. |

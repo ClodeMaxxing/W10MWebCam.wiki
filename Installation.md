@@ -77,8 +77,9 @@ Install [OBS Studio](https://obsproject.com/) and follow [[Using it as a Webcam]
 - **Change the login** (*Network > Login*): changes from the settings page need the login over the USB cable and over
   Wi-Fi alike (any program or web page on the PC the phone is plugged into can reach the USB port). It is `admin` /
   `admin` until you change it, and a warning shows until then. Viewing the page and the video need no login.
-- **Video over Wi-Fi** (*Network*) is on: the video stream has no login (OBS and VLC can't send one), so anyone on your
-  network can watch. Switch it off if you only use the USB cable.
+- **Video over Wi-Fi** (*Network*) is off. On the first start the phone asks once whether to turn it on (*Keep it off* /
+  *Turn it on*). The video stream has no login (OBS and VLC can't send one), so while it is on anyone on your network
+  can watch. Leave it off if you only use the USB cable.
 - **Black screen while streaming** (*Power*) is on: keep it on, it is what lets the phone charge while streaming 4K.
 - The resolution starts at 1080p30; choose 4K30 under *Video* for the full quality (best over USB).
 

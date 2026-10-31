@@ -89,7 +89,7 @@ these do and why is on [[Power and Heat]].
 
 One switch per service, each with its **USB** and **Wi-Fi** addresses underneath (greyed while off):
 
-- **Video over Wi-Fi** (on by default; off in the picture). The USB video is always on.
+- **Video over Wi-Fi** (off by default; the phone asks once at the first start). The USB video is always on.
 - **Web page (settings and status)**: the [[Web Settings Page]] and `/status`. On by default.
 - **Log page (/log)**: the app's log. Off by default.
 - **Stats page (/stats)**: the [[Stats Page]], graphs of the last 12 hours. Off by default.

@@ -36,7 +36,7 @@ bitrate, keyframe, camera or stabilization while streaming restarts the stream f
 
 | Setting | Default | What it does |
 |---|---|---|
-| **Video over Wi-Fi** | On | Video for viewers not on the USB cable (no login on the video). |
+| **Video over Wi-Fi** | Off (asked once at the first start) | Video for viewers not on the USB cable (no login on the video). |
 | **Web page (settings and status)** | On | The [[Web Settings Page]] and `/status`. Only the phone can switch it back on. |
 | **Log page (/log)** | Off | The app's log over USB and Wi-Fi. |
 | **Stats page (/stats)** | Off | The [[Stats Page]]: 12 hours of graphs, sampled every 30 s while on. |

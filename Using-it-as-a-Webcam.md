@@ -7,7 +7,7 @@ format; the settings below do it. The same steps are on the phone (*Viewer setup
 
 | | Over the USB cable | Over Wi-Fi |
 |---|---|---|
-| **Video** | `tcp://127.0.0.1:8020` | `tcp://PHONE-IP:5000` |
+| **Video** | `tcp://127.0.0.1:8020` | `tcp://PHONE-IP:5000` (needs *Network > Video over Wi-Fi* on; off by default) |
 | **Settings page** | `http://127.0.0.1:8020/settings` | `http://PHONE-IP:5001/settings` |
 
 - **USB** addresses work only on the PC the phone is plugged into (and need the IP over USB service, see
