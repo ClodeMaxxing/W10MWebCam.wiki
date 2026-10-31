@@ -57,8 +57,8 @@ camera area says *preview off*.
 
 **Connect from the PC** shows only what you need to get going: the video address and the settings page address, for the
 **USB cable** (`127.0.0.1`, only on the PC the phone is plugged into) and for **Wi-Fi** (the phone's address, any device
-on your network). Wi-Fi video reads *off* while *Video over Wi-Fi* is switched off; the Wi-Fi settings page needs the
-login to change anything. Every other address is listed under **Network**.
+on your network). Wi-Fi video reads *off* while *Video over Wi-Fi* is switched off. The settings page needs the login to
+change anything, over the USB cable and over Wi-Fi. Every other address is listed under **Network**.
 
 **Video**: which camera (rear or front), resolution and frame rate, bitrate, how often a keyframe is sent, start
 streaming when the app opens, and the preview on the phone. Details in [[Settings Reference]].
@@ -94,7 +94,8 @@ One switch per service, each with its **USB** and **Wi-Fi** addresses underneath
 - **Log page (/log)**: the app's log. Off by default.
 - **Stats page (/stats)**: the [[Stats Page]], graphs of the last 12 hours. Off by default.
 
-Then **Login (changes over Wi-Fi)**: user name and new password, and **Save login**. More on [[Network and Login]].
+Then **Login (changes over Wi-Fi)**: user name and new password, and **Save login**. Despite the heading, the login is
+needed for changes over the USB cable too. More on [[Network and Login]].
 
 ## Viewer setup, Details and log
 

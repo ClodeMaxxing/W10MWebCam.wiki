@@ -17,7 +17,7 @@ Zoom, Teams, Discord, browsers and anything else that takes a webcam. Wi-Fi work
 | 🔌 **USB or Wi-Fi** | Over the USB cable (recommended, 60+ Mbps of headroom) or Wi-Fi; both at once if you like. |
 | 🔋 **Charges while streaming** | A black OLED screen at minimum brightness while streaming, so the phone can charge even at 4K (given enough power). |
 | 🎛️ **Camera controls** | Automatic or manual focus, exposure and white balance, focus once and lock, flashlight, front or rear camera. |
-| 🌐 **Web settings page** | Change everything from the PC's browser at `http://127.0.0.1:8020/settings` (or over Wi-Fi with a login). See [[Web Settings Page]]. |
+| 🌐 **Web settings page** | Change everything from the PC's browser at `http://127.0.0.1:8020/settings` (or over Wi-Fi); changes need a login. See [[Web Settings Page]]. |
 | 📈 **Stats page** | Optional graphs of the last 12 hours (frame rate, bitrate, latency, battery, power, heat...) for long sessions. See [[Stats Page]]. |
 | 🌡️ **Power and heat aware** | Shows the real power flow, warns when the charger can't keep up or the phone is hot, optionally drops to 1080p. |
 | 🛟 **Safety nets** | Crash guard, safe mode, a stall watchdog and a self-check keep it streaming or tell you why not. |
@@ -66,7 +66,7 @@ Both had to solve problems a webcam also has, so version 1.1 brought their fixes
 | Power readout (watts in or out of the battery, CPU) | W10MSecurityCam |
 | Heat detection and optional drop to 1080p | W10MSecurityCam |
 | Camera controls: manual focus / exposure / white balance, focus lock, flashlight, stabilization off, hold focus | W10MSecurityCam |
-| Login for changes over Wi-Fi (HTTP Digest) | W10MSecurityCam |
+| Login for changes (HTTP Digest; over Wi-Fi in 1.1, over the USB cable too since 1.1.1) | W10MSecurityCam |
 | *Charger insufficient* notice, stop streaming when unplugged | W10MDashcam |
 | Green look and status card, manual sliders on the phone | W10MDashcam |
 | Network switches, stats page, PC soak monitor | W10MDashcam |

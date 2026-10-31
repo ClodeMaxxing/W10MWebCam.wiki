@@ -7,8 +7,11 @@ on the PC. It came to W10MWebCam 1.1 from W10MSecurityCam and W10MDashcam.
 
 | From | Address | Can change settings? |
 |---|---|---|
-| The PC the phone is plugged into | **`http://127.0.0.1:8020/settings`** (or just `http://127.0.0.1:8020/`) | Yes, always |
-| Any device on the same Wi-Fi | **`http://PHONE-IP:5001/settings`** | After logging in (see [[Network and Login]]); viewing needs no login |
+| The PC the phone is plugged into | **`http://127.0.0.1:8020/settings`** (or just `http://127.0.0.1:8020/`) | After logging in; viewing needs no login |
+| Any device on the same Wi-Fi | **`http://PHONE-IP:5001/settings`** | After logging in; viewing needs no login |
+
+The browser asks for the login before the first change, over the USB cable too: any program or web page on the PC the
+phone is plugged into can reach the USB port. See [[Network and Login]].
 
 The phone shows both under **Connect from the PC**, with its real Wi-Fi address in place of `PHONE-IP`. The USB port
 serves the video and the page together: a player gets video, a browser gets the page.
@@ -46,7 +49,7 @@ for a moment; OBS reconnects by itself.
 ![Network section of the settings page](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-network.png)
 
 Each switch shows its real state as **ON** / **OFF**, with its USB and Wi-Fi addresses as links (greyed while off).
-Below them is the **login** used for changes over Wi-Fi. See [[Network and Login]].
+Below them is the **login** used for changes (over the USB cable and over Wi-Fi). See [[Network and Login]].
 
 ### Viewer setup
 

@@ -1,7 +1,7 @@
 # Building from Source
 
 The source is on [GitHub](https://github.com/ClodeMaxxing/W10MWebCam). Most people should use the ready-made package
-from [Releases](https://github.com/ClodeMaxxing/W10MWebCam/releases) instead (see [[Installation]]).
+from the [latest release](https://github.com/ClodeMaxxing/W10MWebCam/releases/latest) instead (see [[Installation]]).
 
 ## What you need
 

@@ -8,21 +8,27 @@ phone serves in developer mode. You need a browser on the PC, plus (for USB stre
 
 ## 1. Download
 
-From the project's **[Releases](https://github.com/ClodeMaxxing/W10MWebCam/releases)** page, download
-`W10MWebCam_<version>_ARM.zip` and unzip it. Check it against `SHA256SUMS.txt` if you like
-(`certutil -hashfile W10MWebCam_1.1_ARM.zip SHA256` in a command prompt). It holds:
+From the **[latest release](https://github.com/ClodeMaxxing/W10MWebCam/releases/latest)**, download
+`W10MWebCam_<version>_ARM.zip` (for example `W10MWebCam_1.1.1_ARM.zip`) and unzip it. It is ready-built: no compiling
+and nothing else to download. Check it against `SHA256SUMS.txt` from the same release if you like: in PowerShell
+`Get-FileHash .\W10MWebCam_<version>_ARM.zip -Algorithm SHA256`, or in a command prompt
+`certutil -hashfile W10MWebCam_<version>_ARM.zip SHA256`. It holds:
 
 | File | What it is |
 |---|---|
-| `W10MWebCam_<version>_ARM.appx` | The app |
+| `W10MWebCam_<package version>_ARM.appx` | The app (the package version is explained below the table) |
 | `Dependencies\Microsoft.NET.Native.Framework.1.7.appx` | Required: .NET Native framework 1.7 (ARM) |
 | `Dependencies\Microsoft.NET.Native.Runtime.1.7.appx` | Required: .NET Native runtime 1.7 (ARM) |
 | `Dependencies\Microsoft.VCLibs.ARM.14.00.appx` | Required: Visual C++ runtime 14.00 (ARM), for the native encoder |
 | `W10MWebCam.cer` | The self-signed test certificate the app is signed with |
 | `INSTALL.txt` | These steps in short |
+| `LICENSE` | The MIT licence |
 
 The three dependencies are Microsoft's redistributable runtime packages, the same ones Visual Studio puts next to every
 sideload package; they are included so you don't need Visual Studio.
+
+The package version in the `.appx` name has four parts and is not the same as the release number: release 1.1.1 holds
+`W10MWebCam_1.1.0.15_ARM.appx`.
 
 ## 2. Prepare the phone
 
@@ -39,7 +45,7 @@ sideload package; they are included so you don't need Visual Studio.
    install stops with a missing framework error (unless another app already installed them).
 3. Open **W10MWebCam** on the phone and allow the **camera** when asked. It starts streaming after about 2 s.
 
-*Alternative for developers:* `WinAppDeployCmd install -file W10MWebCam_<version>_ARM.appx -ip PHONE-IP -dependency
+*Alternative for developers:* `WinAppDeployCmd install -file W10MWebCam_<package version>_ARM.appx -ip PHONE-IP -dependency
 <the three files>` from the Windows 10 SDK (add `-pin CODE` the first time).
 
 ## 4. Set up the PC (one time)
@@ -68,16 +74,21 @@ Install [OBS Studio](https://obsproject.com/) and follow [[Using it as a Webcam]
 
 ## 5. First settings worth a look
 
-- **Change the login** (*Network > Login*): changes from the settings page over Wi-Fi use `admin` / `admin` until you
-  change it, and a warning shows until then. Over USB no login is needed.
+- **Change the login** (*Network > Login*): changes from the settings page need the login over the USB cable and over
+  Wi-Fi alike (any program or web page on the PC the phone is plugged into can reach the USB port). It is `admin` /
+  `admin` until you change it, and a warning shows until then. Viewing the page and the video need no login.
 - **Video over Wi-Fi** (*Network*) is on: the video stream has no login (OBS and VLC can't send one), so anyone on your
   network can watch. Switch it off if you only use the USB cable.
-- **Blackout screen while streaming** (*Power*) is on: keep it on, it is what lets the phone charge while streaming 4K.
+- **Black screen while streaming** (*Power*) is on: keep it on, it is what lets the phone charge while streaming 4K.
 - The resolution starts at 1080p30; choose 4K30 under *Video* for the full quality (best over USB).
 
 ## Updating
 
-Install the newer package the same way. Settings and the login are kept. W10MWebCam installs beside LumiaCam (the old
+Download the newer release and install the newer package the same way. Settings and the login are kept. If Device
+Portal refuses with *same identity but different contents*, the version number is unchanged: uninstall the app first
+(this resets its settings).
+
+W10MWebCam installs beside LumiaCam (the old
 name), W10MSecurityCam and W10MDashcam: each has its own identity, but only one app can use the camera at a time. If you
 used LumiaCam, uninstall it; its settings are not carried over.
 

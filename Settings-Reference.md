@@ -8,7 +8,7 @@ bitrate, keyframe, camera or stabilization while streaming restarts the stream f
 | Setting | Choices | Default | What it does |
 |---|---|---|---|
 | **Camera** | Rear, Front | Rear | The front camera gives 1080p30; its picture is mirrored on the phone only. |
-| **Resolution** | Whatever the camera offers (950 rear: 4K30/25/24, 1440p, 1080p60/30, 720p60/30, ...) | 3840 × 2160 @ 30 | 4K for content, 1080p30 for video calls (less heat, less power, fine over Wi-Fi). |
+| **Resolution** | Whatever the camera offers (950 rear: 4K30/25/24, 1440p, 1080p60/30, 720p60/30, ...) | 1920 × 1080 @ 30 | 4K for content, 1080p30 for video calls (less heat, less power, fine over Wi-Fi). |
 | **Bitrate** | Auto, 4-60 Mbps | Auto | Encoder target. *Auto* is about 37 Mbps at 4K30 and 9 Mbps at 1080p30. |
 | **Keyframe every** | 0.5, 1, 2, 3 s | 1 s | How often a full frame is sent. Shorter: viewers join and recover faster, slightly more data. |
 | **Start streaming when the app opens** | On / Off | On | Starts by itself about 2 s after the app opens. |
@@ -40,7 +40,7 @@ bitrate, keyframe, camera or stabilization while streaming restarts the stream f
 | **Web page (settings and status)** | On | The [[Web Settings Page]] and `/status`. Only the phone can switch it back on. |
 | **Log page (/log)** | Off | The app's log over USB and Wi-Fi. |
 | **Stats page (/stats)** | Off | The [[Stats Page]]: 12 hours of graphs, sampled every 30 s while on. |
-| **Login (changes over Wi-Fi)** | admin / admin | User and password for changes over Wi-Fi. Empty password = back to admin / admin. |
+| **Login (changes over Wi-Fi)** | admin / admin | User and password for changes on the settings page, over the USB cable and over Wi-Fi (despite the heading). Reading and the video need no login. Empty password = back to admin / admin. |
 
 See [[Network and Login]] for the addresses and how the login works.
 
