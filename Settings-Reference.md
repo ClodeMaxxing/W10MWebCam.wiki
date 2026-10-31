@@ -40,7 +40,7 @@ bitrate, keyframe, camera or stabilization while streaming restarts the stream f
 | **Web page (settings and status)** | On | The [[Web Settings Page]] and `/status`. Only the phone can switch it back on. |
 | **Log page (/log)** | Off | The app's log over USB and Wi-Fi. |
 | **Stats page (/stats)** | Off | The [[Stats Page]]: 12 hours of graphs, sampled every 30 s while on. |
-| **Login (changes over Wi-Fi)** | admin / admin | User and password for changes on the settings page, over the USB cable and over Wi-Fi (despite the heading). Reading and the video need no login. Empty password = back to admin / admin. |
+| **Login (for changes)** | admin / admin | User and password for changes on the settings page, over the USB cable and over Wi-Fi. Reading and the video need no login. Empty password = back to admin / admin. |
 
 See [[Network and Login]] for the addresses and how the login works.
 

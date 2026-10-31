@@ -94,8 +94,8 @@ One switch per service, each with its **USB** and **Wi-Fi** addresses underneath
 - **Log page (/log)**: the app's log. Off by default.
 - **Stats page (/stats)**: the [[Stats Page]], graphs of the last 12 hours. Off by default.
 
-Then **Login (changes over Wi-Fi)**: user name and new password, and **Save login**. Despite the heading, the login is
-needed for changes over the USB cable too. More on [[Network and Login]].
+Then **Login (for changes)**: user name and new password, and **Save login**. The login is needed for changes over the
+USB cable and over Wi-Fi. More on [[Network and Login]].
 
 ## Viewer setup, Details and log
 
