@@ -81,7 +81,7 @@ Install [OBS Studio](https://obsproject.com/) and follow [[Using it as a Webcam]
 - **Video over Wi-Fi** (*Network*) is off. On the first start the phone asks once whether to turn it on (*Keep it off* /
   *Turn it on*). The video stream has no login (OBS and VLC can't send one), so while it is on anyone on your network
   can watch. Leave it off if you only use the USB cable.
-- **Black screen while streaming** (*Power*) is on: keep it on, it is what lets the phone charge while streaming 4K.
+- **Screensaver** (the bar under the status card) is on: keep it on, it is what lets the phone charge while streaming 4K.
 - The resolution starts at 1080p30; choose 4K30 under *Video* for the full quality (best over USB).
 
 ## Updating

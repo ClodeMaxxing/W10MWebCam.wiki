@@ -13,8 +13,8 @@ on the PC. It came to W10MWebCam 1.1 from W10MSecurityCam and W10MDashcam.
 The browser asks for the login before the first change, over the USB cable too: any program or web page on the PC the
 phone is plugged into can reach the USB port. See [[Network and Login]].
 
-The phone shows both under **Connect from the PC**, with its real Wi-Fi address in place of `PHONE-IP`. The USB port
-serves the video and the page together: a player gets video, a browser gets the page.
+The phone shows both in its **WEB UI** group under the status card, with its real Wi-Fi address in place of `PHONE-IP`.
+The USB port serves the video and the page together: a player gets video, a browser gets the page.
 
 ## Switching it on and off
 
@@ -27,30 +27,37 @@ serves the video and the page together: a player gets video, a browser gets the 
 
 ## What's on it
 
-### Status and Connect
+Since 1.4.4 the page is a mirror of the [[Phone Screen]]: the same status card with the stream button as its header
+row, the **H.264 VIDEO** and **WEB UI** groups, the **Preview**, **Screensaver** and **Flashlight** bars, and the same
+drawers in the same order. The screenshots below are from 1.4 and show the older arrangement.
 
-![Status card and Connect addresses](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-status.png)
+### Status and the service groups
 
-The status card is the phone's, refreshed every 2 s (the tiles are explained on [[Phone Screen]]). Hover over or tap a
-tile for its explanation. **Connect** lists the video and settings addresses for the USB cable and Wi-Fi, and links to
-*Viewer setup*. Notices (heat, safe mode, charger insufficient, default login) show here as on the phone.
+![Status card (1.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-status.png)
+
+The status card is the phone's, refreshed every 2 s (the tiles are explained on [[Phone Screen]]); its header row is the
+stream button, so a logged-in browser starts and stops the stream from here. Hover over or tap a tile for its
+explanation. The two service groups list the video and page addresses for the USB cable and Wi-Fi with their state.
+Notices (heat, safe mode, charger insufficient, default login) show here as on the phone, and the **View only** notice
+with its **Log in** button until you sign in; a tap on a control while view-only goes to the login.
 
 ### Video, Camera and Power
 
-![Video, Camera and Power sections](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-video-camera.png)
+![Video, Camera and Power sections (1.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-video-camera.png)
 
-The same settings as on the phone. Switching off *Automatic focus, exposure and white balance* shows a slider and an
-Auto switch for each. Camera changes apply at once, even while streaming, so you can watch the result in OBS (the
-camera picture on the phone only starts when you adjust on the phone itself). Changing resolution, bitrate, keyframe or stabilization restarts the stream
-for a moment; OBS reconnects by itself.
+The same rows, picker tiles and camera tiles as on the phone. Switching off *Automatic focus, exposure and white
+balance* enables the Auto / Manual segment and slider on each tile. Camera changes apply at once, even while streaming,
+so you can watch the result in OBS (the camera picture on the phone only starts when you adjust on the phone itself).
+Changing resolution, bitrate, keyframe or stabilization restarts the stream for a moment; OBS reconnects by itself.
+Switching *Heat protection* off asks for confirmation here too.
 
 ### Network
 
-![Network section of the settings page](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-network.png)
+![Network section of the settings page (1.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-network.png)
 
-Each switch shows its real state as **ON** / **OFF**, with its USB and Wi-Fi addresses as links (greyed while off).
-Below them is the **login** used for changes (over the USB cable and over Wi-Fi; a new password needs 8-64
-characters). See [[Network and Login]].
+Each row shows its real state as **ON** / **OFF**, with its USB and Wi-Fi addresses as links (greyed while off); the
+page's own *Web page* row is locked. Below them is the **login** used for changes (over the USB cable and over Wi-Fi; a
+new password needs 8-64 characters). See [[Network and Login]].
 
 ### Viewer setup
 

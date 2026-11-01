@@ -27,8 +27,8 @@
 | **SAFE MODE** on the phone | The previous launch closed while starting a stream. This launch uses the standard (MP4) engine and doesn't auto-start; press Start. **Return to normal mode** (on the red notice or the settings page) goes back to the low-latency engine. |
 | Engine shows *Safe mode* | The low-latency engine stalled twice, so the app switched to the standard engine by itself. **Return to normal mode** retries. |
 | **SELF-CHECK** in the log | The app failed to start twice in a row, so its saved settings were reset to defaults (the login is kept). |
-| Battery drains / *Charger insufficient* | A better power source (2 A charger, powered hub or dock) or 1080p. Keep *Black screen while streaming* on. See [[Power and Heat]]. |
-| Heat notice | Give the phone air, lower the resolution, or turn on *Lower to 1080p if the phone overheats*. |
+| Battery drains / *Charger insufficient* | A better power source (2 A charger, powered hub or dock) or 1080p. Keep *Screensaver* on. See [[Power and Heat]]. |
+| Heat notice | Give the phone air, lower the resolution, and keep *Heat protection* (Power) on. |
 | The app closes by itself | Switch on *Network > Log page* and open `http://127.0.0.1:8020/log` (or run `tools\Get-Phone-Log.cmd`): the last three sessions are kept, marked *CRASHED*, *closed normally* or *ended abruptly*. Please include it in an issue. |
 | Install fails | See [[Installation]]: dependencies first, the certificate, and developer mode. |
 | Install says *same identity but different contents* | The version number is unchanged. Uninstall the app first (this resets its settings); see [[Installation]]. |
