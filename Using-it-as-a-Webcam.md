@@ -52,5 +52,6 @@ the delay; a shorter one only makes OBS join and recover faster.
 
 ## Several viewers
 
-Any number of viewers can watch at once (USB and Wi-Fi together). Each one starts at the next keyframe; one that falls
-more than 1.5 s behind (slow Wi-Fi) skips ahead to the next keyframe instead of building up delay.
+Up to 4 viewers over the USB cable and 4 over Wi-Fi can watch at once (at most 2 from one Wi-Fi address); one more is
+closed just before its video would start, and the log says "Too many viewers". Each one starts at the next keyframe;
+one that falls more than 1.5 s behind (slow Wi-Fi) skips ahead to the next keyframe instead of building up delay.

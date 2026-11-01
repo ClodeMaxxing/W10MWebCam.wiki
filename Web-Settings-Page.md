@@ -49,7 +49,8 @@ for a moment; OBS reconnects by itself.
 ![Network section of the settings page](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-network.png)
 
 Each switch shows its real state as **ON** / **OFF**, with its USB and Wi-Fi addresses as links (greyed while off).
-Below them is the **login** used for changes (over the USB cable and over Wi-Fi). See [[Network and Login]].
+Below them is the **login** used for changes (over the USB cable and over Wi-Fi; a new password needs 8-64
+characters). See [[Network and Login]].
 
 ### Viewer setup
 

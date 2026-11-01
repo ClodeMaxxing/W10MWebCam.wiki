@@ -35,7 +35,13 @@ The switches are remembered across restarts.
   (or press **Log in** on the page). The USB cable is not exempt because any program or web page on the PC the phone is
   plugged into can reach the USB port.
 - **Reading needs no login:** the settings page itself, `/status`, `/settings/state` and the video (the log and stats
-  pages too, when they are switched on).
+  pages too, when they are switched on). A login the browser does send must be right, though: a wrong or outdated one
+  gets a 401, and the browser renews it or asks again.
+- **New passwords need at least 8 characters** (8-64, since 1.3). A shorter password set before keeps working until you
+  change it.
+- **Wrong logins:** after 5 wrong logins from one address within a minute, that address is refused for 30 seconds
+  (`429 Too Many Requests`). Viewing without a login is not affected.
+- The phone renews the login every 5 minutes; the browser takes the new one by itself without asking for the password.
 - A new install uses **admin / admin**. The phone and the page show a warning until you change it under
   **Network > Login** (on the phone, or on the page once logged in). Saving an empty password resets it to admin / admin;
   it does not remove the login. Forgotten the password? Set a new one on the phone.
@@ -43,6 +49,12 @@ The switches are remembered across restarts.
   Windows password vault on the phone.
 - Other websites can't make your browser change settings: changes need a header only the page itself sends, and the
   address the browser used must be the phone's.
+- Since 1.3 every page, not only changes, needs the address the browser used (`Host`) to be the phone's: `127.0.0.1` or
+  `localhost` over USB, one of the phone's addresses over Wi-Fi. Otherwise the phone answers 403 "Use the phone's
+  address", so another site that points its own name at the phone can't read the log or the settings either. A host
+  name for the phone doesn't work; tools that send no `Host` still get the pages. The phone's addresses are read again
+  when the network changes (a new DHCP lease, another Wi-Fi network).
+- The pages can't be shown inside a frame on another site.
 
 The login was ported from W10MSecurityCam.
 
@@ -53,3 +65,8 @@ The login was ported from W10MSecurityCam.
 | 8020 | USB (IP over USB) | Video and all web pages |
 | 5000 | Wi-Fi | Video (when *Video over Wi-Fi* is on; a browser also gets the web pages here) |
 | 5001 | Wi-Fi | Web pages |
+
+Limits, counted separately for the USB cable and for Wi-Fi so a busy network never locks the PC out over USB: at most
+4 video viewers (at most 2 from one Wi-Fi address) and 8 web requests at a time on the video ports (8020, 5000), and 16
+connections on port 5001. More get "503 Busy, try again"; a viewer over the limit is closed just before its video would
+start. A web request has to arrive complete within 10 seconds, and a request with a body over 64 KB is refused.

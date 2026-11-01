@@ -23,7 +23,8 @@ The signing key (`W10MWebCam/W10MWebCam_TemporaryKey.pfx`) isn't in the reposito
 
 `tools\Build-And-Deploy.cmd` builds Release ARM and installs on the phone (USB first, then Wi-Fi); the app opens by
 itself afterwards. **Increase `Version` in `Package.appxmanifest` for every install**, or Windows refuses a package with
-the same identity but different contents.
+the same identity but different contents. The script finds Visual Studio 2019's MSBuild with vswhere (the 2019
+Community path if vswhere is missing) and writes the one it used to its log.
 
 ## Tools (`tools\`)
 
@@ -37,6 +38,7 @@ the same identity but different contents.
 | `Soak-Monitor.ps1` | Long-run recorder from W10MDashcam: samples `/status` every 30 s to a CSV and keeps an HTML report with graphs (see [[Stats Page]]). |
 | `Monitor-Portal.ps1` | Logs whole-phone CPU, GPU and battery from Device Portal once a minute (`-Pair PIN` first). |
 | `Enable-Crash-Dumps.cmd`, `Get-Crash-Dump.cmd` | Switch on Windows crash dumps for the app through Device Portal, and download them to `tools\dump\`. The method that found the native crash fixed in 1.1 (from W10MSecurityCam). |
+| `Sync-Core.ps1` | Compares the source files W10MWebCam, W10MSecurityCam and W10MDashcam share (`-Check`, exits with 1 when one has drifted) or copies one app's copy over the others (`-Fix -From APP`). Needs the three repositories side by side (default `C:\Claude\...`, or `-SecurityCam`, `-Dashcam`, `-WebCam`). |
 
 Put the phone's Wi-Fi address in `tools\phone-ip.txt` (one line, not committed) for the Wi-Fi fallbacks.
 
