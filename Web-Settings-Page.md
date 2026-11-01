@@ -29,11 +29,11 @@ The USB port serves the video and the page together: a player gets video, a brow
 
 Since 1.4.4 the page is a mirror of the [[Phone Screen]]: the same status card with the stream button as its header
 row, the **H.264 VIDEO** and **WEB UI** groups, the **Preview**, **Screensaver** and **Flashlight** bars, and the same
-drawers in the same order. The screenshots below are from 1.4 and show the older arrangement.
+drawers in the same order.
 
 ### Status and the service groups
 
-![Status card (1.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-status.png)
+![Status card, service groups and bars (1.4.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-status-1.4.4.jpg)
 
 The status card is the phone's, refreshed every 2 s (the tiles are explained on [[Phone Screen]]); its header row is the
 stream button, so a logged-in browser starts and stops the stream from here. Hover over or tap a tile for its
@@ -43,7 +43,7 @@ with its **Log in** button until you sign in; a tap on a control while view-only
 
 ### Video, Camera and Power
 
-![Video, Camera and Power sections (1.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-video-camera.png)
+![Video and Camera drawers (1.4.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-video-camera-1.4.4.jpg)
 
 The same rows, picker tiles and camera tiles as on the phone. Switching off *Automatic focus, exposure and white
 balance* enables the Auto / Manual segment and slider on each tile. Camera changes apply at once, even while streaming,

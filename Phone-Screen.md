@@ -7,7 +7,9 @@ the right scrolls.
 
 ![The phone app while streaming (1.4 layout)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/phone-screen-1.4.webp)
 
-The screenshots on this page are from 1.4; the 1.4.4 panel is the [[Web Settings Page]]'s layout.
+The phone screenshot above is from 1.4; the 1.4.4 panel is laid out exactly as the settings page below.
+
+![The settings page (1.4.4): the status card with the stream button, the tiles, the service groups and the bars](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-status-1.4.4.jpg)
 
 ## The status card
 
@@ -62,9 +64,12 @@ recording can stall the camera; OBS reconnects by itself.
 
 ## Video
 
+![Video and Camera drawers on the settings page (1.4.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-video-camera-1.4.4.jpg)
+
 **Camera** (rear or front), **Resolution**, **Bitrate** and **Keyframe every** as picker tiles (tap one for a list), then
-the **High bandwidth** row. The default is the highest format the camera offers (4K30 on the Lumia 950) at 24 Mbps; the
-bitrate follows the resolution across the 1080p line (4 Mbps at 1080p and below). Details in [[Settings Reference]].
+the **Start streaming when the app opens** row. The default is the highest format the camera offers (4K30 on the Lumia
+950) at 24 Mbps; the bitrate follows the resolution across the 1080p line (4 Mbps at 1080p and below). Details in
+[[Settings Reference]].
 
 ## Camera
 
@@ -93,7 +98,6 @@ One row per service, each with its **USB** and **Wi-Fi** addresses underneath (g
 - **Web page (settings and status)**: the [[Web Settings Page]] and `/status`. On by default.
 - **Log page (/log)**: the app's log. Off by default.
 - **Stats page (/stats)**: the [[Stats Page]], graphs of the last 12 hours. Off by default.
-- **Start streaming when the app opens** (on by default).
 
 Then **Login (for changes)**: user name and new password (8-64 characters), and **Save login**. The login is needed for
 changes over the USB cable and over Wi-Fi. More on [[Network and Login]].

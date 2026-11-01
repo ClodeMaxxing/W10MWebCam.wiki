@@ -21,7 +21,7 @@ a moment; OBS reconnects by itself.
 | **Resolution** (picker) | Whatever the camera offers (950 rear: 4K30/25/24, 1440p, 1080p60/30, 720p60/30, ...) | The highest the camera offers (4K30 on the Lumia 950) | 4K for content, 1080p30 for video calls (less heat, less power, fine over Wi-Fi). |
 | **Bitrate** (picker) | Auto, 1-60 Mbps | 24 Mbps above 1080p, 4 Mbps at or below; follows the resolution across that line | Encoder target. *Auto* is about 37 Mbps at 4K30 and 9 Mbps at 1080p30. |
 | **Keyframe every** (picker) | 0.5, 1, 2, 3 s | 1 s | How often a full frame is sent. Shorter: viewers join and recover faster, slightly more data. |
-| **High bandwidth (over 24 Mbps)** | On / Off | Off | Unlocks 30-60 Mbps (5 GHz Wi-Fi or USB). |
+| **Start streaming when the app opens** | On / Off | On | Starts by itself 2 s after the app opens (6 s at 4K, which needs longer to settle). |
 
 ## Camera
 
@@ -47,7 +47,6 @@ a moment; OBS reconnects by itself.
 | **Web page (settings and status)** | On | The [[Web Settings Page]] and `/status`. Only the phone can switch it back on. |
 | **Log page (/log)** | Off | The app's log over USB and Wi-Fi. |
 | **Stats page (/stats)** | Off | The [[Stats Page]]: 12 hours of graphs, sampled every 30 s while on. |
-| **Start streaming when the app opens** | On | Starts by itself 2 s after the app opens (6 s at 4K, which needs longer to settle). |
 | **Login (for changes)** | admin / admin | User and password for changes on the settings page, over the USB cable and over Wi-Fi. Reading and the video need no login. A new password needs 8-64 characters (one set before 1.3 keeps working). Empty password = back to admin / admin. |
 
 See [[Network and Login]] for the addresses and how the login works.
