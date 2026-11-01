@@ -3,7 +3,7 @@
 The phone app and the [[Web Settings Page]] share one green look (the same as W10MSecurityCam and W10MDashcam) and the
 same sections, so anything you can change on one you can change on the other.
 
-![The phone app while streaming: camera area on the left (preview off, screen blacked out), panel on the right](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/phone-screen.png)
+![The phone app while streaming: camera area on the left (preview off, screen blacked out), panel on the right](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/phone-screen-1.4.webp)
 
 The camera picture (or *Streaming - preview off*) fills the left; the panel on the right scrolls and holds, from the top:
 
@@ -53,7 +53,7 @@ camera area says *preview off*.
 
 ## Connect and Video
 
-![Connect boxes and the Video section](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/phone-connect-video.png)
+![Connect boxes and the folded sections (1.4)](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/phone-connect-1.4.webp)
 
 **Connect from the PC** shows only what you need to get going: the video address and the settings page address, for the
 **USB cable** (`127.0.0.1`, only on the PC the phone is plugged into) and for **Wi-Fi** (the phone's address, any device
@@ -110,3 +110,20 @@ Under **Start/Stop video stream** sit three pills that say what streams where, o
 (with its viewers), **Wi-Fi tcp PHONE-IP:5000** (viewers, or *OFF* while Video over Wi-Fi is off) and **Web page ON/OFF**.
 The dot is green while that transport streams and grey when stopped. Tapping the Wi-Fi or Web pill flips the same switch
 as under *Network* (and opens that section, so the Wi-Fi warning is in view); tapping USB opens *Network*.
+
+## Preview and black screen: one rule set
+
+The same rules run in W10MSecurityCam, W10MDashcam and W10MWebCam (`MainPage.Display.cs`, kept in step by Sync-Core):
+
+| Switch | Where | Default | What it does |
+|---|---|---|---|
+| **Preview on the phone** | Camera | Off | The picture while stopped, and while streaming unless the screen is blacked out. |
+| **Black screen while streaming** | Power | On | Black overlay, brightness 0, and the preview stopped. Tap the black screen to read the status for 15 s. |
+| **Keep the preview running behind the black screen** | Power | Off | The preview stays alive under the overlay, so a tap shows the picture at once. Costs CPU and heat (about twice the app's CPU); heat protection switches it off until charging resumes. |
+
+**Adjusting** (switching *Automatic* off, moving a slider, *Focus once*, *Show camera picture (60 s)*, or a tap on the dark
+preview area) lifts the black screen and shows the picture until 60 s after the last touch. The preview can only start or
+stop while no recording runs, so while streaming each change costs one stream restart (automatic ones at most once a
+minute, button presses always). A preview that disagrees with the black screen is fixed with one restart within a second,
+so the screen is never black with the preview still running unless the override above says so. The manual focus,
+exposure and white balance sliders are always on screen, greyed while automatic.
