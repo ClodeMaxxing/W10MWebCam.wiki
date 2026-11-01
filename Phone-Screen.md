@@ -103,3 +103,10 @@ changes over the USB cable and over Wi-Fi. More on [[Network and Login]].
 
 **Viewer setup** explains which address to use and gives the settings for **OBS Studio**, **VLC** and **ffplay**, the
 same as [[Using it as a Webcam]]. **Details and log** shows the full power readout and the app's log; the log is also on the PC through the *Log page* switch.
+
+## Service pills (1.4.1)
+
+Under **Start/Stop video stream** sit three pills that say what streams where, one line each: **USB tcp 127.0.0.1:8020**
+(with its viewers), **Wi-Fi tcp PHONE-IP:5000** (viewers, or *OFF* while Video over Wi-Fi is off) and **Web page ON/OFF**.
+The dot is green while that transport streams and grey when stopped. Tapping the Wi-Fi or Web pill flips the same switch
+as under *Network* (and opens that section, so the Wi-Fi warning is in view); tapping USB opens *Network*.

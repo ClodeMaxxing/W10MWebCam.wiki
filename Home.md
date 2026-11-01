@@ -4,6 +4,12 @@
 open the app, and its rear camera becomes a webcam: OBS Studio picks up the video and its *Virtual Camera* passes it to
 Zoom, Teams, Discord, browsers and anything else that takes a webcam. Wi-Fi works too.
 
+**New in 1.4.1** (feature parity with W10MSecurityCam and W10MDashcam): heat protection is on by default and does the
+full set (1080p, black screen, stabilization off, focus held, flashlight locked) with a chime and vibration; service
+pills under the start button show what streams where (USB, Wi-Fi, web page) and flip the switches; a login change needs
+the current password; the 4K start waits 6 s and the camera settings have crash guards. Details in the
+[changelog](https://github.com/ClodeMaxxing/W10MWebCam/blob/main/CHANGELOG.md).
+
 | The phone | The web settings page |
 |---|---|
 | ![The phone app while streaming](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/phone-status.png) | ![The settings page: status card and connect addresses](https://raw.githubusercontent.com/wiki/ClodeMaxxing/W10MWebCam/images/web-status.png) |

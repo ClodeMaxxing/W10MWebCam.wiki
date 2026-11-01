@@ -11,7 +11,7 @@ bitrate, keyframe, camera or stabilization while streaming restarts the stream f
 | **Resolution** | Whatever the camera offers (950 rear: 4K30/25/24, 1440p, 1080p60/30, 720p60/30, ...) | 1920 × 1080 @ 30 | 4K for content, 1080p30 for video calls (less heat, less power, fine over Wi-Fi). |
 | **Bitrate** | Auto, 4-60 Mbps | Auto | Encoder target. *Auto* is about 37 Mbps at 4K30 and 9 Mbps at 1080p30. |
 | **Keyframe every** | 0.5, 1, 2, 3 s | 1 s | How often a full frame is sent. Shorter: viewers join and recover faster, slightly more data. |
-| **Start streaming when the app opens** | On / Off | On | Starts by itself about 2 s after the app opens. |
+| **Start streaming when the app opens** | On / Off | On | Starts by itself 2 s after the app opens (6 s at 4K, which needs longer to settle). |
 | **Preview on the phone** | On / Off | On | The live picture on the phone (hidden by the black screen while streaming). Changes take effect while the stream is stopped. |
 
 ## Camera
@@ -29,7 +29,7 @@ bitrate, keyframe, camera or stabilization while streaming restarts the stream f
 | Setting | Default | What it does |
 |---|---|---|
 | **Black screen while streaming** | On | Black OLED screen at minimum brightness; tap for 15 s of controls. |
-| **Lower to 1080p if the phone overheats** | Off | 1080p / 6 Mbps while the battery is hot. See [[Power and Heat]]. |
+| **Lower to 1080p if the phone overheats** | On | While the battery is hot: 1080p / 6 Mbps, black screen, stabilization off, focus held, flashlight locked. Off = warning only. See [[Power and Heat]]. |
 | **When unplugged, stop streaming after** | Never | 30 s, 1, 2 or 5 min countdown on battery, with *Keep streaming* to skip it once. |
 
 ## Network

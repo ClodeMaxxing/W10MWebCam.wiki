@@ -22,7 +22,7 @@ powered USB hub or a USB-C dock that passes both data and power, or use a lower 
 | **Power readout** | W10MSecurityCam | Watts into the battery (charging) or the phone's draw (on battery): the *Into battery* / *Battery draw* tile. A 5-minute average that restarts whenever the charging state changes, so it needs a few minutes. Logged once a minute; full text under *Details and log*. |
 | **Charger insufficient** notice | W10MDashcam | Amber notice when the battery drains although the phone says *Charging*. |
 | **Heat detection** | W10MSecurityCam | See below. The *Temp* tile and a red notice. |
-| **Lower to 1080p if the phone overheats** | W10MSecurityCam | Optional, off by default. See below. |
+| **Lower to 1080p if the phone overheats** | W10MSecurityCam | On by default since 1.4.1: the full set, see below. |
 | **When unplugged, stop streaming after** | W10MDashcam | Optional, *Never* by default. See below. |
 | **Flashlight off after 30 s** | W10MSecurityCam | The LED heats the phone and can't be dimmed on the 950. |
 | **Stabilization off / hold focus** | W10MSecurityCam | For a fixed mount: less processing and heat. |
@@ -34,12 +34,14 @@ when the battery gets too hot, **Windows pauses charging**. So when charging pau
 *adequate*, below 95 %, the app takes the battery as hot:
 
 - the **Temp** tile reads *Paused*, then *Hot*, and a red notice explains;
-- with **Lower to 1080p if the phone overheats** on, the stream drops to **1080p at 6 Mbps** (heat protection, *Protect*
-  on the tile). It goes back to your settings once charging has resumed for 30 s and at least 3 minutes have passed. Your
-  saved settings are never changed, so a restart comes back with them.
+- with **Lower to 1080p if the phone overheats** on, heat protection sets in (*Protect* on the tile, a chime and a
+  vibration): the stream drops to **1080p at 6 Mbps**, the screen goes black, stabilization is switched off, focus is
+  held and the flashlight is locked, and the greyed controls and the web page say so. It goes back to your settings
+  (with a short chime) once charging has resumed for 30 s and at least 3 minutes have passed. Your saved settings are
+  never changed, so a restart comes back with them.
 
-The option is **off by default** so a recording never changes resolution on its own. In W10MSecurityCam this protection
-is always on; here you choose.
+Since 1.4.1 the option is **on by default**, as in W10MSecurityCam and W10MDashcam; switch it off if a recording must
+never change resolution on its own (the app then only warns).
 
 To keep it cool: take the phone out of its case, keep it out of the sun and away from the PC's exhaust, stand it so air
 reaches the back, and use 1080p for long calls (4K is rarely needed for a video call).

@@ -43,7 +43,7 @@ The switches are remembered across restarts.
   (`429 Too Many Requests`). Viewing without a login is not affected.
 - The phone renews the login every 5 minutes; the browser takes the new one by itself without asking for the password.
 - A new install uses **admin / admin**. The phone and the page show a warning until you change it under
-  **Network > Login** (on the phone, or on the page once logged in). Saving an empty password resets it to admin / admin;
+  **Network > Login** (on the phone, or on the page once logged in). Changing it needs the current password as well. Saving an empty password resets it to admin / admin;
   it does not remove the login. Forgotten the password? Set a new one on the phone.
 - The login uses HTTP Digest (the browser's own login box; the password is not sent in clear) and is kept in the
   Windows password vault on the phone.
