@@ -39,6 +39,7 @@ when the battery gets too hot, **Windows pauses charging**. So when charging pau
   locked, and the greyed controls and the settings page say so. It goes back to your settings (with a short chime)
   once charging has resumed for 30 s and at least 3 minutes have passed. Your saved settings are never changed, so a
   restart comes back with them.
+  It also ends when the battery is full and resting on the charger, and at once when you switch Heat protection off.
 
 Since 1.4.1 the option is **on by default**, as in W10MSecurityCam and W10MDashcam. Switch it off if a recording must
 never change resolution on its own: the app asks first (a hot phone on a weak charger then drains until it dies), and a

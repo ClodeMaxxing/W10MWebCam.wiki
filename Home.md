@@ -4,6 +4,10 @@
 open the app, and its rear camera becomes a webcam: OBS Studio picks up the video and its *Virtual Camera* passes it to
 Zoom, Teams, Discord, browsers and anything else that takes a webcam. Wi-Fi works too.
 
+**New in 1.4.5**: a fix for a blurred picture after *Focus once* (repaired by itself when the app opens), and heat
+protection ends reliably when switched off or when a full battery rests on the charger. See the
+[release notes](https://github.com/ClodeMaxxing/W10MWebCam/releases/tag/v1.4.5).
+
 **New in 1.4.1** (feature parity with W10MSecurityCam and W10MDashcam): heat protection is on by default and does the
 full set (1080p, black screen, stabilization off, focus held, flashlight locked) with a chime and vibration; service
 pills under the start button show what streams where (USB, Wi-Fi, web page) and flip the switches; a login change needs

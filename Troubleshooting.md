@@ -11,6 +11,7 @@
 
 | Symptom | Fix |
 |---|---|
+| Picture blurred (sharp for a second after each start) | The focus was locked at the lens's nearest point. 1.4.5 switches such a saved focus back to automatic when the app opens; otherwise set Focus to Auto under Camera. |
 | OBS black / "connecting" | Replug USB. Check the app is streaming and viewers become 1. Toggle the OBS source off and on. Make sure *Input format* is `h264` and *Local File* is unticked. |
 | VLC connects but never plays | Add `:demux=h264` under *Show more options > Edit Options*, or run `vlc --demux=h264 tcp://127.0.0.1:8020`. |
 | Wi-Fi address doesn't play | *Network > Video over Wi-Fi* must be on. Use the address the phone shows (port 5000 for video, 5001 for pages). The PC and phone must be on the same network. |
